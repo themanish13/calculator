@@ -1,0 +1,100 @@
+:root {
+    --main-bg: #dbc1ac;
+    --button-bg: #99744a;
+    --button-hover: #414a37;
+    --display-bg: #414a37;
+    --display-color: #dbc1ac;
+    --shadow-color: #414a37;
+    --operator-bg: #99744a;
+    --operator-hover: #414a37;
+    --equal-bg: #99744a;
+    --equal-hover: #414a37;
+    --clear-bg: #99744a;
+    --clear-hover: #414a37;
+    --font-color: #dbc1ac;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--main-bg);
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    background: var(--main-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px var(--shadow-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#display {
+    width: 260px;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    background-color: var(--display-bg);
+    color: var(--display-color);
+    box-shadow: inset 3px 3px var(--shadow-color);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: var(--button-bg);
+    color: var(--font-color);
+    box-shadow: 4px 4px var(--shadow-color);
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}
+
+button:active {
+    box-shadow: 0 0 var(--shadow-color);
+    transform: translate(3px, 3px);
+}
+
+.operator {
+    background-color: var(--operator-bg);
+}
+
+.operator:hover {
+    background-color: var(--operator-hover);
+}
+
+.equal {
+    background-color: var(--equal-bg);
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background-color: var(--equal-hover);
+}
+
+.clear {
+    background-color: var(--clear-bg);
+}
+
+.clear:hover {
+    background-color: var(--clear-hover);
+}
